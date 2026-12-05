@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Returning to Fuel</title>
+<style>body{font:17px/1.5 -apple-system,sans-serif;max-width:30rem;margin:4rem auto;padding:0 1.25rem;text-align:center}
+a{display:inline-block;margin-top:1rem;padding:.7rem 1.2rem;border-radius:.6rem;background:#1f6f4a;color:#fff;text-decoration:none}</style>
+</head>
+<body>
+<p>Returning to Fuel…</p>
+<a id="go" href="fuellog://whoop-callback">Open Fuel</a>
+<script>
+  var target = "fuellog://whoop-callback" + location.search;
+  document.getElementById("go").href = target;
+  location.replace(target);
+</script>
+</body>
+</html>
